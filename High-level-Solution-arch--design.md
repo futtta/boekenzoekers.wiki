@@ -14,6 +14,12 @@ die backend-code zou om de X minuten moeten draaien om meest recente posts op te
 
 backend-code moet ook oude posts verwijderen (ouder dan x dagen waarbij we voorlopig uitgaan van x = 90 dagen). we moeten zien dat we dat rechtstreeks op de timestamp op de db kunnen doen, zodat dat volledig in SQL kan.
 
+### Libraries
+
+* https://getcomposer.org/ Composer voor het downloaden van libraries
+* https://developers.facebook.com/docs/reference/php Facebook PHP SDK
+* Een library voor de mysql connectie ?
+
 ## frontend
 frontend kan betrekkelijk eenvoudig; zoekveld, resultaten (zonder foto's) met timestamp (die ook in db moet)
 
@@ -26,3 +32,4 @@ bedoeling is om mensen enkel te laten zoeken op plaats (we gebruiken die lijst m
 * gebruiken we een php-framework (symphony, laravel, cakephp, ...) of doen we native php (ik ken die frameworks niet, maar als jullie aandringen kan het wel)?
 * wat doen we met posts met 2 locaties (vb. lokeren eksaarde)? ik zou in de eerste versie stoppen met door de lijst gemeentes te lopen als we een hit hebben, later aan te passen ..
 * wat doen we met "boom" en soortgelijke namen van gemeentes die ook zelfstandig naamwoord zijn? we riskeren veel false positives enerzijds, maar anderzijds kunnen we dat niet volledige negeren. "de boom" en "een boom" (en nog enkele andere voorzetsels) negeren? en/ of moet een plaatsnaam met hoofdletter beginnen (ik schrijf regelmatig zonder hoofdletters, dus liever niet)?
+* Bootstrap (http://getbootstrap.com/) gebruiken voor de layout ? Dit heeft een support voor de meest gebruikte browsers en kan ook met smartphone gebruikt worden.
