@@ -14,6 +14,8 @@ die backend-code zou om de X minuten moeten draaien om meest recente posts op te
 
 backend-code moet ook oude posts verwijderen (ouder dan x dagen waarbij we voorlopig uitgaan van x = 90 dagen). we moeten zien dat we dat rechtstreeks op de timestamp op de db kunnen doen, zodat dat volledig in SQL kan.
 
+alle settings (FB credentials, database credentials) moeten in een aparte config-file. zorg dat de config-file zelf git-ignored is, maar dat er een config-sample.php file is met voorbeeld wat erin moet.
+
 ### Libraries
 
 * https://getcomposer.org/ Composer voor het downloaden van libraries
