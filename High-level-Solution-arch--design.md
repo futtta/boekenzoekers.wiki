@@ -31,7 +31,7 @@ bedoeling is om mensen enkel te laten zoeken op plaats (we gebruiken die lijst m
 
 ## open vragen
 
-* gebruiken we een php-framework (symphony, laravel, cakephp, ...) of doen we native php (ik ken die frameworks niet, maar als jullie aandringen kan het wel)?
+* gebruiken we een php-framework (symphony, laravel, cakephp, ...) of doen we native php? -> native PHP + composer packages
 * wat doen we met posts met 2 locaties (vb. lokeren eksaarde)? ik zou in de eerste versie stoppen met door de lijst gemeentes te lopen als we een hit hebben, later aan te passen ..
 * wat doen we met "boom" en soortgelijke namen van gemeentes die ook zelfstandig naamwoord zijn? we riskeren veel false positives enerzijds, maar anderzijds kunnen we dat niet volledige negeren. "de boom" en "een boom" (en nog enkele andere voorzetsels) negeren? en/ of moet een plaatsnaam met hoofdletter beginnen (ik schrijf regelmatig zonder hoofdletters, dus liever niet)?
-* Bootstrap (http://getbootstrap.com/) gebruiken voor de layout ? Dit heeft een support voor de meest gebruikte browsers en kan ook met smartphone gebruikt worden.
+* Bootstrap (http://getbootstrap.com/) gebruiken voor de layout ? Dit heeft een support voor de meest gebruikte browsers en kan ook met smartphone gebruikt worden. -> @futtta is geen grote fan (omwille van overhead vs custom CSS en ik ben een perf.geek), maar als het moet dan moet het.
