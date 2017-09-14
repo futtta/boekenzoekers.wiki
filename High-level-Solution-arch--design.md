@@ -12,6 +12,8 @@ dat alles gaat in de database in een redelijk vlakke tabel: id; locatie; fbpost-
 
 die backend-code zou om de X minuten moeten draaien om meest recente posts op te halen (ik creeer een cron-job op de server die de URL naar de backend-code oproept)
 
+backend-code moet ook oude posts verwijderen (ouder dan x dagen waarbij we voorlopig uitgaan van x = 90 dagen). we moeten zien dat we dat rechtstreeks op de timestamp op de db kunnen doen, zodat dat volledig in SQL kan.
+
 ## frontend
 frontend kan betrekkelijk eenvoudig; zoekveld, resultaten (zonder foto's) met timestamp (die ook in db moet)
 
