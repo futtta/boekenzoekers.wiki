@@ -1,19 +1,19 @@
 ```mysql
- CREATE TABLE `fbData` (
-  `id` int(10) UNSIGNED NOT NULL,
-  `locatie` mediumint(4) DEFAULT NULL,
-  `fbURL` varchar(255) DEFAULT NULL,
-  `fbTime` timestamp NULL DEFAULT NULL,
-  `fbTekst` text
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+--
+-- Tabelstructuur voor tabel `gemeentes`
+--
 
 CREATE TABLE `gemeentes` (
   `id` mediumint(4) UNSIGNED NOT NULL,
-  `postcode` mediumint(4) UNSIGNED NOT NULL,
-  `naam` varchar(100) NOT NULL
+  `zipcode` mediumint(4) UNSIGNED NOT NULL,
+  `name` varchar(100) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
-INSERT INTO `gemeentes` (`id`, `postcode`, `naam`) VALUES
+--
+-- Gegevens worden geëxporteerd voor tabel `gemeentes`
+--
+
+INSERT INTO `gemeentes` (`id`, `zipcode`, `name`) VALUES
 (1, 9420, 'Aaigem'),
 (2, 8511, 'Aalbeke'),
 (3, 9300, 'Aalst'),
@@ -1997,7 +1997,7 @@ INSERT INTO `gemeentes` (`id`, `postcode`, `naam`) VALUES
 (1981, 7740, 'Pecq'),
 (1982, 3990, 'Peer'),
 (1983, 7120, 'Peissant');
-INSERT INTO `gemeentes` (`id`, `postcode`, `naam`) VALUES
+INSERT INTO `gemeentes` (`id`, `zipcode`, `name`) VALUES
 (1984, 4287, 'Pellaines'),
 (1985, 3212, 'Pellenberg'),
 (1986, 1670, 'Pepingen'),
@@ -2919,13 +2919,49 @@ INSERT INTO `gemeentes` (`id`, `postcode`, `naam`) VALUES
 (2902, 9052, 'Zwijnaarde'),
 (2903, 2070, 'Zwijndrecht');
 
-ALTER TABLE `fbData`
-  ADD PRIMARY KEY (`id`);
+-- --------------------------------------------------------
+
+--
+-- Tabelstructuur voor tabel `posts`
+--
+
+CREATE TABLE `posts` (
+  `id` int(10) UNSIGNED NOT NULL,
+  `zipcode` mediumint(4) DEFAULT NULL,
+  `userID` varchar(255) DEFAULT NULL,
+  `postID` varchar(255) NOT NULL,
+  `time` timestamp NULL DEFAULT NULL,
+  `text` text
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+--
+-- Indexen voor geëxporteerde tabellen
+--
+
+--
+-- Indexen voor tabel `gemeentes`
+--
 ALTER TABLE `gemeentes`
   ADD PRIMARY KEY (`id`);
 
-ALTER TABLE `fbData`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
+--
+-- Indexen voor tabel `posts`
+--
+ALTER TABLE `posts`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- AUTO_INCREMENT voor geëxporteerde tabellen
+--
+
+--
+-- AUTO_INCREMENT voor een tabel `gemeentes`
+--
 ALTER TABLE `gemeentes`
   MODIFY `id` mediumint(4) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2904;
+--
+-- AUTO_INCREMENT voor een tabel `posts`
+--
+ALTER TABLE `posts`
+  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
 ```
