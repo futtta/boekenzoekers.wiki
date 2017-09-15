@@ -2928,7 +2928,6 @@ INSERT INTO `gemeentes` (`id`, `zipcode`, `name`) VALUES
 CREATE TABLE `posts` (
   `id` int(10) UNSIGNED NOT NULL,
   `zipcode` mediumint(4) DEFAULT NULL,
-  `userID` varchar(255) DEFAULT NULL,
   `postID` varchar(255) NOT NULL,
   `time` timestamp NULL DEFAULT NULL,
   `text` text
