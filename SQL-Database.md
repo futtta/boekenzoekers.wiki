@@ -2904,7 +2904,8 @@ CREATE TABLE `posts` (
   `gemeente` varchar(255) NOT NULL,
   `postID` varchar(255) NOT NULL,
   `time` timestamp NULL DEFAULT NULL,
-  `text` text
+  `text` text,
+  `auteur` varchar(255) DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 --
