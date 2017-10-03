@@ -2938,4 +2938,13 @@ ALTER TABLE `gemeentes`
 --
 ALTER TABLE `posts`
   MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT;
+
+CREATE INDEX idx_zipcode
+ON posts(zipcode);
+
+CREATE INDEX idx_gemeente
+ON posts(gemeente);
+
+CREATE INDEX idx_auteur
+ON posts(auteur);
 ```
